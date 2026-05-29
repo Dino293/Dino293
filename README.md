@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Muhammad Indra 👋
 
-<!--
-**Dino293/Dino293** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Web Developer passionate about building responsive and interactive web applications using JavaScript, React.js, and RESTful APIs.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 Informatics Engineering Graduate
+* 💻 Focused on Front-End & Back-End Web Development
+* ⚛️ Learning React.js, Node.js, Express.js, and modern web architecture
+* 🌐 Experienced in SPA, REST API, and responsive web development
+* 🛒 Internship experience with Magento and WordPress
+
+## 🛠️ Tech Stack
+
+* HTML
+* CSS
+* JavaScript
+* React.js
+* Node.js
+* Express.js
+* Tailwind CSS
+* PHP
+* Magento
+
+## 📌 Featured Projects
+
+### 📝 Notes App
+
+Interactive notes application with CRUD and API integration.
+
+### 🌍 Share Story App
+
+SPA application with authentication, camera, geolocation, and maps.
+
+### 🧠 AI Quiz LMS
+
+Interactive LMS quiz application using React.js and Tailwind CSS.
+
+## 📫 Connect With Me
+
+* LinkedIn: linkedin.com/in/muhammad-indra-92198a36b
+* Email: [muhindra293@gmail.com](mailto:muhindra293@gmail.com)
